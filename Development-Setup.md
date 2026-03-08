@@ -10,7 +10,7 @@ Steps for setting up a development environment for compiling and deploying Chica
 3. You should be able to press the Verify button in the top left and compile the code successfully! But the game will not work yet.
 
 
-## Setup littlefs-upload 
+## Setup arduino-littlefs-upload 
 
 1. Close Arduino IDE
 2. [Download the latest `arduino-littlefs-upload.vsix` file here](https://github.com/earlephilhower/arduino-littlefs-upload/releases)
@@ -31,3 +31,12 @@ Steps for setting up a development environment for compiling and deploying Chica
 2. Press `ctrl` + `shift` + `p` and run `Upload LittleFS to Pico/ESP8266/ESP32` to deploy the Lua game code
 
 DONE!
+
+
+
+## Troubleshooting
+
+Sometimes Upload LittleFS can fail the first time you run it after plugging in your device even if the correct COM port is selected. You can fix this by changing the selected port and then changing it back to the right one. This is also mentioned on the littlefs-upload readme.
+
+
+If you get an error about a port permissions issue when uploading to the device. Try a different USB port that isn't a usb hub or PC case port.
