@@ -1,4 +1,4 @@
-# Steps for setting up a development environment for compiling and deploying Chicagotchi
+Steps for setting up a development environment for compiling and deploying Chicagotchi
 
 ## Arduino IDE
 
