@@ -36,7 +36,10 @@ DONE!
 
 ## Troubleshooting
 
-Sometimes Upload LittleFS can fail the first time you run it after plugging in your device even if the correct COM port is selected. You can fix this by changing the selected port and then changing it back to the right one. This is also mentioned on the littlefs-upload readme.
+- Sometimes Upload LittleFS can fail the first time you run it after plugging in your device even if the correct COM port is selected. You can fix this by changing the selected port and then changing it back to the right one. This is also mentioned on the littlefs-upload readme.
 
 
-If you get an error about a port permissions issue when uploading to the device. Try a different USB port that isn't a usb hub or PC case port.
+- If you get an error about a port permissions issue when uploading to the device. Try a different USB port that isn't a usb hub or PC case port.
+
+- `ERROR: Partition entry not found in csv file!`
+Make sure your Partition Scheme in `Tools/Partition Scheme` is set to `Default 4MB with spiffs`
