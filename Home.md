@@ -1,3 +1,5 @@
-Welcome to the Chicagotchi wiki!
+# Chicagotchi Wiki!
 
-[LINKS TO THINGS HERE]
+[Development Setup](https://github.com/DwayneSpades/Chicagotchi/wiki/Development-Setup)
+
+[MORE LINKS TO THINGS HERE]
