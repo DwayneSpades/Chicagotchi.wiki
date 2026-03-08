@@ -41,5 +41,4 @@ DONE!
 
 - If you get an error about a port permissions issue when uploading to the device. Try a different USB port that isn't a usb hub or PC case port.
 
-- `ERROR: Partition entry not found in csv file!`
-Make sure your Partition Scheme in `Tools/Partition Scheme` is set to `Default 4MB with spiffs`
+- If LittleFS gives you says, `ERROR: Partition entry not found in csv file!`. Make sure your Partition Scheme in `Tools/Partition Scheme` is set to `Default 4MB with spiffs`
