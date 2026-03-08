@@ -30,7 +30,7 @@ Steps for setting up a development environment for compiling and deploying Chica
 * Press Upload Arrow on the top left of Arduino IDE and wait for it to deploy
 * Press `ctrl` + `shift` + `p` and run `Upload LittleFS to Pico/ESP8266/ESP32` to deploy the Lua game code
 
-DONE!
+:tada: DONE!! :tada:
 
 
 
