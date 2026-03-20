@@ -21,6 +21,11 @@ Steps for setting up a development environment for compiling and deploying Chica
 ## Connecting ESP32
 
 * Open Arduino IDE
+* [Follow setup steps from this TFT Feather Guide](https://learn.adafruit.com/esp32-s3-reverse-tft-feather/arduino-ide-setup-2)
+  * Open Arduino IDE settings and paste this into the "Additional Boards Managers URL" field:
+
+`https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json`
+* Open The Boards Manager. Search and install "esp32" by espressif systems
 * Connect ESP32 to computer
   * Recommended to use a USB port directly on the motherboard, avoid case ports or usb hubs if you can.
 * Select the correct device in `Tools/Board/ESP32/` to `Adafruit Feather ESP32-S3 Reverse TFT`
