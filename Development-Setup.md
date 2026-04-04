@@ -16,6 +16,8 @@ Steps for setting up a development environment for compiling and deploying Chica
 * [Download the latest `arduino-littlefs-upload.vsix` file here](https://github.com/earlephilhower/arduino-littlefs-upload/releases)
 * Put the file here. You might need to enable "show hidden folders"
   * Windows:`C:\Users\{username}\.arduinoIDE\plugins`
+  * (Create this directory if it does not exist)
+* To build littlefs do `[Ctrl] + [Shift] + [P]`, then "Upload LittleFS to Pico/ESP8266/ESP32".
 
 
 ## Connecting ESP32
