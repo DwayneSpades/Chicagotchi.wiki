@@ -7,6 +7,7 @@ Steps for setting up a development environment for compiling and deploying Chica
 * Accept all of the drivers and little things Arduino wants to install the first time you open it.
 * Copy contents of `Chicagotchi/Libraries` to the Arduino IDE's global libraries directory. Default Libraries directory is
   * Windows: `C:\Users\{username}\OneDrive\Documents\Arduino\libraries`
+  * Linux: `~/Arduino/libraries`
 * You should be able to press the Verify button in the top left and compile the code successfully! But the game will not work yet.
 
 
