@@ -20,6 +20,7 @@ Steps for setting up a development environment for compiling and deploying Chica
   * Linux: `/home/<username>/.arduinoIDE/plugins/`
   * (If .arduinoIDE has no plugins folder, create it)
 * To build littlefs do `[Ctrl] + [Shift] + [P]`, then "Upload LittleFS to Pico/ESP8266/ESP32".
+ * (Having the Serial Monitor open will cause a "Permissions" issue)
 
 
 ## Connecting ESP32
