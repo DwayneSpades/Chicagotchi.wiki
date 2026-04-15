@@ -1,4 +1,5 @@
 # VSCode
+- JTAG is supported by ESP32S3
 
 Install the [PlatformIO Extension](https://platformio.org/platformio-ide).
 
