@@ -6,6 +6,7 @@ There's two kinds of CPP/Lua functions:
 - Lua->CPP functions, "Engine Functions"
   - Engine functions are defined and registered in CPP, and called by Lua.
     - performance-intensive operations like rendering
+    - exist in the `myrtle` table (i.e. `myrtle.foo()`)
 
 # Network functions
 ## Gameplay Functions (in Lua)
@@ -28,7 +29,7 @@ Called when a gameplay packet is received.
 `packetId` is the Lua-defined id of the packet.<br>
 `packet` is a Lua table containing Lua-defined data<br>
 
-### `sendMessage(peerAddr, packetId, packet)` / `myrtle.sendMessage(peerAddr, packetId, packet)`<br>
+### `myrtle.sendMessage(peerAddr, packetId, packet)`<br>
 Sends a message to a peer over the network
 
 `peerAddr` is the 6-byte MAC address of the device.<br>
