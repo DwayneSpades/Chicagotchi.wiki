@@ -4,7 +4,7 @@
 When you crash you should see an exception
 
 # Exception Decoder
-Ctrl+Alt+P -> ESP Exception Decoder
+`Ctrl+Alt+P` -> ESP Exception Decoder
 - It may ask you to recompile, then it will say "Paste Exception to Decode"
 
 An exception might look like 
