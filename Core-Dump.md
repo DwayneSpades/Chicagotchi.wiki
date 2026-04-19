@@ -3,7 +3,7 @@
 - Tools/USB Mode : Hardware CDC and JTAG
 
 Then, Verify + Push
-You might error with "Device not found at port" or something similar. The device may switch to its alt port -- check the dropdown and switch to the other one to fix.
+You might error with "Device not found at port" or something similar. This is because the device may switch to its alt port when using these settings -- check the dropdown and switch to the other one to fix.
 
 When you crash you should see an exception
 
