@@ -9,7 +9,8 @@ Steps for setting up a development environment for compiling and deploying Chica
   * Windows: `C:\Users\{username}\OneDrive\Documents\Arduino\libraries`
   * Linux: `~/Arduino/libraries`
 * You should be able to press the Verify button in the top left and compile the code successfully! But the game will not work yet.
-
+* For **MAXIMALLY ENJOYABLE DEVELOPMENT**, go to `File/Preferences` and under the main `Settings` tab, go to `Compiler warnings` and set it to `All`.
+  * This will help you avoid things like undefined behavior from not including a return statement in a typed function (yes, it **will** just let you compile it and say nothing)
 
 ## Setup arduino-littlefs-upload 
 
