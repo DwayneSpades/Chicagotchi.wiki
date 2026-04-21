@@ -1,6 +1,8 @@
 # Extension
 - get the `.vsix` from https://open-vsx.org/extension/dankeboy36/esp-exception-decoder by dankeboy36
 - install to `.arduinoIDE/plugins`, creating the folder if it does not exist
+  - on Windows, under `C:\Users\{username}\`
+  - on Linux, under `home/{username}/`
  
 # Settings
 - Tools/Core Level Debug : Debug
