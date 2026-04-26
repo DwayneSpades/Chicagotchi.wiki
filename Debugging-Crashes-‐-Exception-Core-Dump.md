@@ -1,4 +1,4 @@
-By default the Arduino IDE doesn't output any exception info when you crash. ESP32-S3's have a Joint Test Action Group (JTAG) debugger that will output exception info if configured correctly. The output is not readable though, and you'll need an Exception Decoder to get the stack trace from where you crashed back
+By default the Arduino IDE doesn't output any exception info when you crash. ESP32-S3's have a Joint Test Action Group (JTAG) debugger that will output exception info if configured correctly. The output is not human readable though, and you'll need an Exception Decoder to get the stack trace from where you crashed back
 
 # Installation
 - get the `.vsix` from [dankeboy36's github](https://github.com/dankeboy36/esp-exception-decoder/releases/download/1.0.2/esp-exception-decoder-1.0.2.vsix)
