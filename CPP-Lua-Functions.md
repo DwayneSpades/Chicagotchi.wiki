@@ -15,6 +15,7 @@ Called when a peer is discovered.
 You can do things like streetpass, or even queue up a message to send back out in response
 
 `peerAddr` is the 6-byte MAC address of the device as a string.<br>
+<br>
 
 ### `myrtle_on_peer_lost(peerAddr)`<br>
 Called when a peer has not responded past a set time.
