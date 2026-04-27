@@ -21,6 +21,7 @@ Called when a peer has not responded past a set time.
 This is just so Lua can clean up whatever it needs to
 
 `peerAddr` is the 6-byte MAC address of the device as a string.<br>
+<br>
 
 ###  `myrtle_on_packetrecv(peerAddr, packetId, packet)`<br>
 Called when a gameplay packet is received.
@@ -28,6 +29,7 @@ Called when a gameplay packet is received.
 `peerAddr` is the 6-byte MAC address of the device as a string.<br>
 `packetId` is the Lua-defined id of the packet.<br>
 `packet` is a Lua table containing Lua-defined data<br>
+<br>
 
 ### `myrtle.sendMessage(peerAddr, packetId, packet)`<br>
 Sends a message to a peer over the network
@@ -35,3 +37,4 @@ Sends a message to a peer over the network
 `peerAddr` is the 6-byte MAC address of the device as a string.<br>
 `packetId` is the Lua-defined id of the packet.<br>
 `packet` is a Lua table containing Lua-defined data<br>
+<br>
