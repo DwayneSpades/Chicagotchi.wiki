@@ -48,6 +48,7 @@ Steps for setting up a development environment for compiling and deploying Chica
 
 
 ## Troubleshooting
+- MAKE SURE SERIAL MONITOR IS CLOSED - IT FIGHTS WITH LITTLEFS
 
 - Sometimes Upload LittleFS can fail the first time you run it after plugging in your device even if the correct COM port is selected. You can fix this by changing the selected port and then changing it back to the right one. This is also mentioned on the littlefs-upload readme.
 
